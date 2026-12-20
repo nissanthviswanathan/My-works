@@ -1,0 +1,10 @@
+# credentials: only the template is kept
+env/*
+!env/.env.example
+logs/
+picks/
+KILL
+.orb_live.lock
+__pycache__/
+*.pyc
+.venv/
